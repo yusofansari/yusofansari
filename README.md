@@ -8,7 +8,7 @@ I build and run [**SaveYourClicks**](https://saveyourclicks.com) — working at 
 
 ### 🔭 Featured work — MCP servers for Google Marketing
 
-[Model Context Protocol](https://modelcontextprotocol.io/) servers that let [Claude](https://claude.ai) and other AI clients talk to Google's marketing platforms in plain language:
+[Model Context Protocol](https://modelcontextprotocol.io/) servers that let any MCP client — [Claude](https://claude.ai), Cursor, Windsurf, Cline, VS Code, ChatGPT — talk to Google's marketing platforms in plain language:
 
 | Repo | What it does | Tools |
 |------|--------------|-------|
