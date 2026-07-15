@@ -18,6 +18,12 @@ I build and run [**SaveYourClicks**](https://saveyourclicks.com) — working at 
 
 Each is a standalone, self-hostable server with per-user OAuth 2.0.
 
+### 🤖 Claude Code plugins & AI agents
+
+| Repo | What it does |
+|------|--------------|
+| [**ai-qa-agent**](https://github.com/yusofansari/ai-qa-agent) | Autonomous AI QA agent — logs into any web-app dashboard with Puppeteer to hunt bugs, tear down competitor products, or auto-generate a user manual. Installs as a Claude Code plugin. |
+
 ### 🛠️ Tech I work with
 
 `Python` · `Node.js` · `Model Context Protocol` · `Claude / Anthropic API` · `Google Ads / GA4 / Search Console APIs` · `n8n` · `React` · `Three.js` · `nginx`
