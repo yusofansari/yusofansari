@@ -12,9 +12,9 @@ I build and run [**SaveYourClicks**](https://saveyourclicks.com) — working at 
 
 | Repo | What it does | Free hosted connector | Tools (hosted) |
 |------|--------------|-----------------------|----------------|
-| [**google-search-console-mcp**](https://github.com/yusofansari/google-search-console-mcp) | Search analytics, Google AI Overviews data, URL inspection, keyword cannibalization; full access adds sitemap and property changes you confirm first | `saveyourclicks.com/mcp/gsc` (read-only) · `saveyourclicks.com/mcp/gsc-full` (full access) | 45 · 47 |
-| [**google-analytics-mcp**](https://github.com/yusofansari/google-analytics-mcp) | GA4 traffic, conversions, funnels, cohorts, real-time & e-commerce reporting | `saveyourclicks.com/mcp/ga4` | 46 |
-| [**google-ads-mcp**](https://github.com/yusofansari/google-ads-mcp) | Campaigns, keywords, search terms, GAQL, Auction Insights; guarded changes to budgets, bids, status and negatives; manager (MCC) accounts | `saveyourclicks.com/mcp/gads` | 62 |
+| [**google-search-console-mcp**](https://github.com/yusofansari/google-search-console-mcp) | Search analytics, Google AI Overviews data, URL inspection, keyword cannibalization; full access adds sitemap and property changes you confirm first | `saveyourclicks.com/mcp/gsc?via=github` (read-only) · `saveyourclicks.com/mcp/gsc-full?via=github` (full access) | 45 · 47 |
+| [**google-analytics-mcp**](https://github.com/yusofansari/google-analytics-mcp) | GA4 traffic, conversions, funnels, cohorts, real-time & e-commerce reporting | `saveyourclicks.com/mcp/ga4?via=github` | 46 |
+| [**google-ads-mcp**](https://github.com/yusofansari/google-ads-mcp) | Campaigns, keywords, search terms, GAQL, Auction Insights; guarded changes to budgets, bids, status and negatives; manager (MCC) accounts | `saveyourclicks.com/mcp/gads?via=github` | 62 |
 
 **New: a free AI visibility check in every hosted connector.** Ask *"check my AI visibility for example.com"* and it shows how often ChatGPT mentions and cites your site when it answers about 20 real buyer questions, and which competitors it names instead.
 
