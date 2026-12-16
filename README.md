@@ -8,13 +8,13 @@ I build and run [**SaveYourClicks**](https://saveyourclicks.com) — working at 
 
 ### Featured work — MCP servers for Google Marketing
 
-[Model Context Protocol](https://modelcontextprotocol.io/) servers that let any MCP client — [Claude](https://claude.ai), ChatGPT, Grok Build (formerly Cursor), VS Code, Codex, Cline and more — talk to Google's marketing platforms in plain language. Each one runs as a **free hosted connector** (paste a URL, sign in with Google, no install) and is open source (MIT) for self-hosting. Together, the full-access Search Console, GA4 and Google Ads connectors offer 155 tools.
+[Model Context Protocol](https://modelcontextprotocol.io/) servers that let any MCP client — [Claude](https://claude.ai), ChatGPT, Grok Build (formerly Cursor), VS Code, Codex, Cline and more — talk to Google's marketing platforms in plain language. Each one runs as a **free hosted connector** (paste a URL, sign in with Google, no install) and is open source (MIT) for self-hosting. Together, the full-access Search Console, GA4 and Google Ads connectors offer 114 tools.
 
 | Repo | What it does | Free hosted connector | Tools (hosted) |
 |------|--------------|-----------------------|----------------|
-| [**google-search-console-mcp**](https://github.com/yusofansari/google-search-console-mcp) | Search analytics, Google AI Overviews data, URL inspection, keyword cannibalization; full access adds sitemap and property changes you confirm first | `saveyourclicks.com/mcp/gsc?via=github` (read-only) · `saveyourclicks.com/mcp/gsc-full?via=github` (full access) | 45 · 47 |
-| [**google-analytics-mcp**](https://github.com/yusofansari/google-analytics-mcp) | GA4 traffic, conversions, funnels, cohorts, real-time & e-commerce reporting | `saveyourclicks.com/mcp/ga4?via=github` | 46 |
-| [**google-ads-mcp**](https://github.com/yusofansari/google-ads-mcp) | Campaigns, keywords, search terms, GAQL, Auction Insights; guarded changes to budgets, bids, status and negatives; manager (MCC) accounts | `saveyourclicks.com/mcp/gads?via=github` | 62 |
+| [**google-search-console-mcp**](https://github.com/yusofansari/google-search-console-mcp) | Search analytics, Google AI Overviews data, URL inspection, keyword cannibalization; full access adds sitemap and property changes you confirm first | `saveyourclicks.com/mcp/gsc?via=github` (read-only) · `saveyourclicks.com/mcp/gsc-full?via=github` (full access) | 36 · 38 |
+| [**google-analytics-mcp**](https://github.com/yusofansari/google-analytics-mcp) | GA4 traffic, conversions, funnels, cohorts, real-time & e-commerce reporting | `saveyourclicks.com/mcp/ga4?via=github` | 27 |
+| [**google-ads-mcp**](https://github.com/yusofansari/google-ads-mcp) | Campaigns, keywords, search terms, GAQL, Auction Insights; guarded changes to budgets, bids, status and negatives; manager (MCC) accounts | `saveyourclicks.com/mcp/gads?via=github` | 49 |
 
 **New: a free AI visibility check in every hosted connector.** Ask *"check my AI visibility for example.com"* and it shows how often ChatGPT mentions and cites your site when it answers about 20 real buyer questions, and which competitors it names instead.
 
